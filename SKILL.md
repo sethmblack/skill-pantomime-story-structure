@@ -3,8 +3,9 @@ name: pantomime-story-structure
 description: Tell a complete story using only physical movement, gesture, and facial expression without words. Based on Red Skelton's "Silent Spot" methodology for creating universal, wordless comedy and storyt...
 license: MIT
 metadata:
-  version: 1.0.1
   author: sethmblack
+  version: 1.0.4629
+repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
 - comedy
